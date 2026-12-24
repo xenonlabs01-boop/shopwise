@@ -1,0 +1,10 @@
+{
+  "_comment": "Launch bar for the voice assistant. These are PRODUCT decisions - edit them.",
+  "answer_correct_rate_min": 0.85,
+  "false_answer_rate_on_unanswerable_max": 0.1,
+  "grounded_rate_min": 0.95,
+  "voice_ok_rate_min": 0.9,
+  "p95_time_to_first_word_ms_max": 3000,
+  "cost_per_1k_queries_usd_max": 30.0,
+  "infra_error_rate_max": 0.02
+}

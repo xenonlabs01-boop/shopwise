@@ -1,0 +1,15 @@
+[project]
+name = "shopwise"
+version = "0.1.0"
+description = "A voice shopping assistant over real Amazon product data, built to learn RAG, prompt caching, evals and latency percentiles."
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=1.0",
+    "fastembed>=0.4",
+    "rank-bm25>=0.2.2",
+    "numpy>=1.26",
+    "pydantic>=2.6",
+]
+
+[tool.uv]
+package = false
